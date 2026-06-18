@@ -1,7 +1,7 @@
 import 'dotenv/config';
 import express from 'express';
 import routes from './routes/routes.js';
-
+import { initializeDatabase } from './configs/Database.js';
 const app = express();
 
 app.use(express.json());
